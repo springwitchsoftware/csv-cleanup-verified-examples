@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "apify": {
+      "command": "npx",
+      "args": ["-y", "@apify/actors-mcp-server", "--actors", "springwitchsoftware/csv-cleanup-verified"],
+      "env": { "APIFY_TOKEN": "<your token>" }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "csvText": "id,name,joined\n1, Ada ,01/02/2024\n2,Grace,15/03/2024\n1,Ada,01/02/2024\n",
+  "keyColumns": ["id"],
+  "dateColumns": ["joined"],
+  "dateFormats": ["%d/%m/%Y"]
+}
